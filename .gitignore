@@ -1,0 +1,11 @@
+# Local test helpers, screenshots and browser profiles
+/tools/
+
+# Archives built by scripts/build.py (published via GitHub Releases instead)
+/release/
+
+# Temporary local previews
+/readme-preview.tmp.html
+
+__pycache__/
+*.py[cod]
