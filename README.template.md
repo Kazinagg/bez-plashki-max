@@ -1,6 +1,6 @@
 # <div id="top"></div>
 
-<!-- pixel-kit:header style="modern" theme="emerald-clean" title="БЕЗ ПЛАШКИ MAX" subtitle="Пегас и ИнфоБелГУ — без лишних окон" spec1="BROWSERS: CHROMIUM + FIREFOX" spec2="TARGETS: PEGAS + DEKANAT" spec3="DATA: ZERO COLLECTION" tag="v1.2.0" out="assets/generated/header.svg" -->
+<!-- pixel-kit:header style="modern" theme="emerald-clean" title="БЕЗ ПЛАШКИ MAX" subtitle="Пегас и ИнфоБелГУ — без лишних окон" spec1="BROWSERS: CHROMIUM + FIREFOX" spec2="TARGETS: PEGAS + DEKANAT" spec3="DATA: ZERO COLLECTION" tag="v1.2.1" out="assets/generated/header.svg" -->
 
 <div align="center">
 
@@ -30,7 +30,7 @@
 <!-- pixel-kit:metrics style="modern" theme="emerald-clean" out="assets/generated/metrics.svg" -->
 - label="САЙТА" value="2" delta="Пегас + Деканат" trend="neutral"
 - label="СБОР ДАННЫХ" value="0" status="ЛОКАЛЬНО"
-- label="ВЕРСИЯ" value="1.2.0" status="АКТУАЛЬНО"
+- label="ВЕРСИЯ" value="1.2.1" status="АКТУАЛЬНО"
 - label="ЛИЦЕНЗИЯ" value="MIT" status="OPEN SOURCE"
 <!-- /pixel-kit:metrics -->
 
@@ -119,7 +119,7 @@
 
 **Деканат.** Старый блок `#modal.modal` со ссылкой `/auth/max/` по-прежнему скрывается CSS-правилом с `display: none !important`. Для обновлённой плашки, которую сайт монтирует в закрытый Shadow DOM со случайными именами тегов и классов, нативным `<dialog>.showModal()` и картинками в `data:image/png`, работают два слоя защиты: распознавание inline-скрипта со ссылкой `/auth/max/` (включая `atob(...)`) и структурная проверка закрытого Shadow DOM через `openOrClosedShadowRoot`. Найденное окно штатно закрывается через `dialog.close()` и удаляется из DOM.
 
-**Границы работы.** Селекторы привязаны к наличию ссылки `/auth/max/`, поэтому обычные диалоги и служебные окна сайтов не затрагиваются. Расширение не использует `permissions`, фоновые страницы и сетевые запросы — только `content_scripts` на двух доменах.
+**Границы работы.** Селекторы и детектор привязаны к ссылке `/auth/max/` и структуре обфусцированной плашки MAX, поэтому обычные диалоги и служебные окна сайтов не затрагиваются. Расширение не использует `permissions`, фоновые страницы и сетевые запросы — только `content_scripts` на двух доменах.
 
 <!-- /pixel-kit:window -->
 

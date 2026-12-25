@@ -98,7 +98,7 @@
       <rect x="0" y="0" width="70" height="18" rx="9" fill="var(--bg-panel)" stroke="var(--border-chassis)" stroke-width="1"/>
       <text x="35" y="12" fill="var(--primary)" font-size="9" font-weight="600" text-anchor="middle" class="font-sans">АКТУАЛЬНО</text>
     </g>
-    <text x="448" y="59" fill="var(--text-main)" font-size="26" font-weight="700" class="font-sans" letter-spacing="-0.5">1.2.0</text>
+    <text x="448" y="59" fill="var(--text-main)" font-size="26" font-weight="700" class="font-sans" letter-spacing="-0.5">1.2.1</text>
     
     <path d="M 577 81 Q 589 73 601 77 T 621 71" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
     <circle cx="621" cy="71" r="2.5" fill="var(--accent)"/>

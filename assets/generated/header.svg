@@ -114,6 +114,6 @@
   <g transform="translate(698, 32)">
     <rect x="0" y="0" width="120" height="32" rx="16" fill="var(--bg-panel)" stroke="var(--border-chassis)" stroke-width="1"/>
     <circle cx="16" cy="16" r="3.5" fill="var(--primary)"/>
-    <text x="66" y="20" fill="var(--text-main)" font-size="11" font-weight="600" text-anchor="middle" class="font-sans">v1.2.0</text>
+    <text x="66" y="20" fill="var(--text-main)" font-size="11" font-weight="600" text-anchor="middle" class="font-sans">v1.2.1</text>
   </g>
 </svg>
