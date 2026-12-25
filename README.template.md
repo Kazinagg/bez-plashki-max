@@ -1,18 +1,14 @@
 # <div id="top"></div>
 
-<!-- pixel-kit:header style="modern" theme="emerald-clean" title="БЕЗ ПЛАШКИ MAX" subtitle="Пегас и ИнфоБелГУ — без лишних окон" spec1="BROWSERS: CHROMIUM + FIREFOX" spec2="TARGETS: PEGAS + DEKANAT" spec3="DATA: ZERO COLLECTION" tag="v1.2.1" out="assets/generated/header.svg" -->
+<!-- readme-kit:header style="modern" theme="emerald-clean" title="БЕЗ ПЛАШКИ MAX" subtitle="Пегас и ИнфоБелГУ — без лишних окон" spec1="BROWSERS: CHROMIUM + FIREFOX" spec2="TARGETS: PEGAS + DEKANAT" spec3="DATA: ZERO COLLECTION" tag="v1.2.1" out="assets/generated/header.svg" -->
 
 <div align="center">
 
-<!-- pixel-kit:chip style="modern" theme="emerald-clean" type="closed" text="CHROMIUM + FIREFOX" out="assets/generated/chip-platforms.svg" -->
-&nbsp;
-<!-- pixel-kit:chip style="modern" theme="emerald-clean" type="closed" text="ПЕГАС + ДЕКАНАТ" out="assets/generated/chip-sites.svg" -->
-&nbsp;
-<!-- pixel-kit:chip style="modern" theme="emerald-clean" type="pulse" text="БЕЗ СБОРА ДАННЫХ" out="assets/generated/chip-privacy.svg" -->
+<!-- readme-kit:navbar style="modern" theme="emerald-clean" clickable="true" items="Что убирает*:#что-убирает,Скачать:#скачать,Установка:#установка,Как работает:#как-это-работает,Разработка:#для-разработчиков" out="assets/generated/navbar.svg" -->
 
 <br/>
 
-<!-- pixel-kit:divider style="modern" theme="emerald-clean" out="assets/generated/divider-top.svg" -->
+<!-- readme-kit:divider style="modern" theme="emerald-clean" out="assets/generated/divider-top.svg" -->
 
 </div>
 
@@ -27,16 +23,23 @@
 
 Расширение ничего не отправляет наружу, не читает cookies и не перехватывает сетевые запросы.
 
-<!-- pixel-kit:metrics style="modern" theme="emerald-clean" out="assets/generated/metrics.svg" -->
+<!-- readme-kit:features style="modern" theme="emerald-clean" columns="2" title="КЛЮЧЕВЫЕ ОСОБЕННОСТИ" out="assets/generated/features.svg" -->
+- icon="zap" title="Пегас (Moodle)" desc="Скрывает модалку MAX, затемнение и возвращает прокрутку" badge="ПЕГАС"
+- icon="layers" title="Деканат (Shadow DOM)" desc="Обходит и старый #modal, и закрытый Shadow DOM со случайными тегами" badge="ДЕКАНАТ" highlight="true"
+- icon="shield" title="Ноль разрешений" desc="Без permissions, фонового скрипта, аналитики и сетевых запросов" badge="PRIVACY"
+- icon="code" title="Chromium и Firefox" desc="Единый исходник MV3 и воспроизводимая сборка без зависимостей" badge="MV3"
+<!-- /readme-kit:features -->
+
+<!-- readme-kit:metrics style="modern" theme="emerald-clean" out="assets/generated/metrics.svg" -->
 - label="САЙТА" value="2" delta="Пегас + Деканат" trend="neutral"
 - label="СБОР ДАННЫХ" value="0" status="ЛОКАЛЬНО"
 - label="ВЕРСИЯ" value="1.2.1" status="АКТУАЛЬНО"
 - label="ЛИЦЕНЗИЯ" value="MIT" status="OPEN SOURCE"
-<!-- /pixel-kit:metrics -->
+<!-- /readme-kit:metrics -->
 
-<!-- pixel-kit:quote style="modern" theme="emerald-clean" badge="NOTE" title="ПРИВАТНОСТЬ" subtitle="Всё происходит только в вашем браузере" out="assets/generated/quote-privacy.svg" -->
+<!-- readme-kit:quote style="modern" theme="emerald-clean" badge="NOTE" title="ПРИВАТНОСТЬ" subtitle="Всё происходит только в вашем браузере" out="assets/generated/quote-privacy.svg" -->
 **В расширении нет фонового скрипта, аналитики, рекламы и внешних запросов.** CSS и небольшой скрипт запускаются только на `pegas.bsuedu.ru` и `dekanat.bsuedu.ru`, а затем просто скрывают нужное окно.
-<!-- /pixel-kit:quote -->
+<!-- /readme-kit:quote -->
 
 ## Скачать
 
@@ -48,6 +51,12 @@
 Все версии и исходники — на странице [GitHub Releases](https://github.com/Kazinagg/bez-plashki-max/releases/latest).
 
 ## Установка
+
+<!-- readme-kit:steps style="modern" theme="emerald-clean" layout="horizontal" title="БЫСТРЫЙ СТАРТ" out="assets/generated/steps-install.svg" -->
+- num="01" title="Скачать" cmd="bez-plashki-max-chromium.zip" desc="Или .xpi для Firefox 121+"
+- num="02" title="Загрузить" cmd="chrome://extensions" desc="Режим разработчика → Распакованное"
+- num="03" title="Обновить" cmd="F5 на сайте" desc="Плашка MAX больше не появляется"
+<!-- /readme-kit:steps -->
 
 ### Chrome, Edge, Яндекс Браузер и другие Chromium-браузеры
 
@@ -79,7 +88,7 @@
 4. Выберите скачанный `.xpi` (или файл `manifest.json` из папки `firefox` репозитория).
 5. Расширение появится в списке до перезапуска Firefox. Обновите вкладки Пегаса и Деканата.
 
-<!-- pixel-kit:callout style="modern" theme="emerald-clean" type="warning" title="FIREFOX: ВРЕМЕННАЯ УСТАНОВКА" subtitle="После перезапуска Firefox XPI нужно загрузить снова" out="assets/generated/callout-firefox.svg" -->
+<!-- readme-kit:callout style="modern" theme="emerald-clean" type="warning" title="FIREFOX: ВРЕМЕННАЯ УСТАНОВКА" subtitle="После перезапуска Firefox XPI нужно загрузить снова" out="assets/generated/callout-firefox.svg" -->
 
 **Почему так.** Обычный Firefox разрешает постоянно устанавливать только дополнения, подписанные Mozilla. Наш XPI не подписан, поэтому штатный способ для него — временная загрузка через `about:debugging`. Для постоянной работы без публикации в AMO нужна подпись Mozilla (unlisted-дистрибуция) либо специальная сборка Firefox (Developer Edition, Nightly или ESR) с отключённой проверкой подписей.
 
@@ -113,7 +122,13 @@
 
 ## Как это работает
 
-<!-- pixel-kit:window style="modern" theme="emerald-clean" title="ПОД КАПОТОМ" tag="LOCAL ONLY" out_top="assets/generated/window-top.svg" out_bottom="assets/generated/window-bottom.svg" -->
+<!-- readme-kit:flow style="modern" theme="emerald-clean" layout="pipeline" title="СХЕМА РАБОТЫ" out="assets/generated/flow-arch.svg" -->
+- label="document_start" sub="CSS :has() + Observer" icon="zap"
+- label="Детектор MAX" sub="atob / Shadow DOM" icon="layers" edge="match"
+- label="Штатный выход" sub="dialog.close() / hide" icon="shield" highlight="true"
+<!-- /readme-kit:flow -->
+
+<!-- readme-kit:window style="modern" theme="emerald-clean" title="ПОД КАПОТОМ" tag="LOCAL ONLY" out_top="assets/generated/window-top.svg" out_bottom="assets/generated/window-bottom.svg" -->
 
 **Пегас.** Плагин `local_bsubanner` создаёт обычное Moodle-модальное окно с кнопкой «Привязать» и ссылкой `/auth/max/`. CSS-правило с `:has()` скрывает это окно и его затемняющую подложку ещё до первой отрисовки. Когда Moodle добавляет окну класс `show`, наблюдатель `MutationObserver` штатно нажимает кнопку закрытия — сайт сам снимает `modal-open` с `<body>` и возвращает прокрутку.
 
@@ -121,7 +136,7 @@
 
 **Границы работы.** Селекторы и детектор привязаны к ссылке `/auth/max/` и структуре обфусцированной плашки MAX, поэтому обычные диалоги и служебные окна сайтов не затрагиваются. Расширение не использует `permissions`, фоновые страницы и сетевые запросы — только `content_scripts` на двух доменах.
 
-<!-- /pixel-kit:window -->
+<!-- /readme-kit:window -->
 
 ## Для разработчиков
 
@@ -141,18 +156,18 @@ python scripts/build.py
 
 `firefox/` не редактируют вручную: его пересобирает `scripts/build.py` из `extension/` (добавляет `browser_specific_settings.gecko`, id `bez-plashki-max@kazinagg.github.io` и `strict_min_version: 121.0`). Для работы нужен Python 3.9+ и стандартная библиотека.
 
-```
+<!-- readme-kit:filetree style="modern" theme="emerald-clean" title="СТРУКТУРА РЕПОЗИТОРИЯ" out="assets/generated/filetree.svg" -->
 bez-plashki-max/
-├── extension/          # Chromium: manifest.json, CSS, JS, иконки
+├── extension/          # Chromium: manifest.json, CSS, JS, иконки *
 ├── firefox/            # сгенерированная Firefox-сборка
 ├── scripts/build.py    # сборка firefox/ и архивов в release/
 ├── assets/generated/   # SVG-блоки ReadmeKit
 ├── README.template.md  # исходный шаблон этого README
 ├── README.md
 └── LICENSE
-```
+<!-- /readme-kit:filetree -->
 
-Дизайн README собран через **ReadmeKit 5.1.0** в стиле **modern** с темой **emerald-clean**. В репозитории хранится и шаблон `README.template.md`, и сгенерированные SVG-ассеты.
+Дизайн README собран через **ReadmeKit 7.2** в стиле **modern** с темой **emerald-clean**. В репозитории хранится и шаблон `README.template.md`, и сгенерированные SVG-ассеты.
 
 ## Совместимость и проверка
 
@@ -171,6 +186,6 @@ bez-plashki-max/
 
 <div align="center">
 
-<!-- pixel-kit:footer style="modern" theme="emerald-clean" status="БЕЗ ПЛАШКИ MAX // ЛОКАЛЬНО И ПРИВАТНО" sub="v1.2.1 · MIT · GitHub" nav="НАВЕРХ" out="assets/generated/footer.svg" -->
+<!-- readme-kit:footer style="modern" theme="emerald-clean" status="БЕЗ ПЛАШКИ MAX // ЛОКАЛЬНО И ПРИВАТНО" sub="v1.2.1 · MIT · GitHub" nav="НАВЕРХ" out="assets/generated/footer.svg" -->
 
 </div>

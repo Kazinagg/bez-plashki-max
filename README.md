@@ -4,11 +4,17 @@
 
 <div align="center">
 
-<img src="assets/generated/chip-platforms.svg" alt="CHROMIUM + FIREFOX" />
+<div align="center">
+<a href="#что-убирает"><img src="assets/generated/navbar-emerald-clean-1.svg" alt="Что убирает" /></a>
 &nbsp;
-<img src="assets/generated/chip-sites.svg" alt="ПЕГАС + ДЕКАНАТ" />
+<a href="#скачать"><img src="assets/generated/navbar-emerald-clean-2.svg" alt="Скачать" /></a>
 &nbsp;
-<img src="assets/generated/chip-privacy.svg" alt="БЕЗ СБОРА ДАННЫХ" />
+<a href="#установка"><img src="assets/generated/navbar-emerald-clean-3.svg" alt="Установка" /></a>
+&nbsp;
+<a href="#как-это-работает"><img src="assets/generated/navbar-emerald-clean-4.svg" alt="Как работает" /></a>
+&nbsp;
+<a href="#для-разработчиков"><img src="assets/generated/navbar-emerald-clean-5.svg" alt="Разработка" /></a>
+</div>
 
 <br/>
 
@@ -27,6 +33,8 @@
 
 Расширение ничего не отправляет наружу, не читает cookies и не перехватывает сетевые запросы.
 
+<img src="assets/generated/features.svg" width="100%" alt="КЛЮЧЕВЫЕ ОСОБЕННОСТИ" />
+
 <img src="assets/generated/metrics.svg" width="100%" alt="Metrics" />
 
 > <img src="assets/generated/quote-privacy.svg" width="100%" alt="ПРИВАТНОСТЬ" />
@@ -43,6 +51,8 @@
 Все версии и исходники — на странице [GitHub Releases](https://github.com/Kazinagg/bez-plashki-max/releases/latest).
 
 ## Установка
+
+<img src="assets/generated/steps-install.svg" width="100%" alt="БЫСТРЫЙ СТАРТ" />
 
 ### Chrome, Edge, Яндекс Браузер и другие Chromium-браузеры
 
@@ -108,12 +118,10 @@
 
 ## Как это работает
 
+<img src="assets/generated/flow-arch.svg" width="100%" alt="СХЕМА РАБОТЫ" />
+
+<div><img src="assets/generated/window-top.svg" align="left" width="100%" /></div>
 <table width="100%">
-<tr>
-<td width="100%" align="center">
-<img src="assets/generated/window-top.svg" width="100%" />
-</td>
-</tr>
 <tr>
 <td width="2000">
 
@@ -123,11 +131,8 @@
 
 **Границы работы.** Селекторы и детектор привязаны к ссылке `/auth/max/` и структуре обфусцированной плашки MAX, поэтому обычные диалоги и служебные окна сайтов не затрагиваются. Расширение не использует `permissions`, фоновые страницы и сетевые запросы — только `content_scripts` на двух доменах.
 
-</td>
-</tr>
-<tr>
-<td width="100%" align="center">
-<img src="assets/generated/window-bottom.svg" width="100%" />
+<div><a href="#top"><img src="assets/generated/window-bottom.svg" width="100%" /></a></div>
+
 </td>
 </tr>
 </table>
@@ -150,18 +155,9 @@ python scripts/build.py
 
 `firefox/` не редактируют вручную: его пересобирает `scripts/build.py` из `extension/` (добавляет `browser_specific_settings.gecko`, id `bez-plashki-max@kazinagg.github.io` и `strict_min_version: 121.0`). Для работы нужен Python 3.9+ и стандартная библиотека.
 
-```
-bez-plashki-max/
-├── extension/          # Chromium: manifest.json, CSS, JS, иконки
-├── firefox/            # сгенерированная Firefox-сборка
-├── scripts/build.py    # сборка firefox/ и архивов в release/
-├── assets/generated/   # SVG-блоки ReadmeKit
-├── README.template.md  # исходный шаблон этого README
-├── README.md
-└── LICENSE
-```
+<img src="assets/generated/filetree.svg" width="100%" alt="СТРУКТУРА РЕПОЗИТОРИЯ" />
 
-Дизайн README собран через **ReadmeKit 5.1.0** в стиле **modern** с темой **emerald-clean**. В репозитории хранится и шаблон `README.template.md`, и сгенерированные SVG-ассеты.
+Дизайн README собран через **ReadmeKit 7.2** в стиле **modern** с темой **emerald-clean**. В репозитории хранится и шаблон `README.template.md`, и сгенерированные SVG-ассеты.
 
 ## Совместимость и проверка
 
