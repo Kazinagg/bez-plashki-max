@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Без плашки MAX — Пегас и Деканат",
   "short_name": "Без MAX",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Скрывает окно «Вход через мессенджер MAX» на Пегасе и в ИнфоБелГУ (dekanat.bsuedu.ru).",
   "homepage_url": "https://github.com/Kazinagg/bez-plashki-max",
   "minimum_chrome_version": "105",

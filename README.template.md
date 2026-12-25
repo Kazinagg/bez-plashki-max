@@ -117,7 +117,7 @@
 
 **Пегас.** Плагин `local_bsubanner` создаёт обычное Moodle-модальное окно с кнопкой «Привязать» и ссылкой `/auth/max/`. CSS-правило с `:has()` скрывает это окно и его затемняющую подложку ещё до первой отрисовки. Когда Moodle добавляет окну класс `show`, наблюдатель `MutationObserver` штатно нажимает кнопку закрытия — сайт сам снимает `modal-open` с `<body>` и возвращает прокрутку.
 
-**Деканат.** Плашка — это простой блок `#modal.modal` с той же ссылкой `/auth/max/`. Сайт выставляет ему `display: block` инлайновым стилем, поэтому CSS-правило использует `display: none !important`. Прокрутка на Деканате отдельно не блокируется.
+**Деканат.** Старый блок `#modal.modal` со ссылкой `/auth/max/` по-прежнему скрывается CSS-правилом с `display: none !important`. Для обновлённой плашки, которую сайт монтирует в закрытый Shadow DOM со случайными именами тегов и классов, нативным `<dialog>.showModal()` и картинками в `data:image/png`, работают два слоя защиты: распознавание inline-скрипта со ссылкой `/auth/max/` (включая `atob(...)`) и структурная проверка закрытого Shadow DOM через `openOrClosedShadowRoot`. Найденное окно штатно закрывается через `dialog.close()` и удаляется из DOM.
 
 **Границы работы.** Селекторы привязаны к наличию ссылки `/auth/max/`, поэтому обычные диалоги и служебные окна сайтов не затрагиваются. Расширение не использует `permissions`, фоновые страницы и сетевые запросы — только `content_scripts` на двух доменах.
 
@@ -163,7 +163,7 @@ bez-plashki-max/
 | Mozilla Firefox | 162.0.1 | ✅ проверено: Пегас и Деканат (XPI, временное дополнение) |
 | Google Chrome, Opera, Brave, Vivaldi | — | общая Chromium-сборка; отдельный прогон не проводился |
 
-Нужен Chromium 105+ или Firefox 121+ — из-за CSS-селектора `:has()`. Проверка выполнена 22 декабря 2026 года.
+Нужен Chromium 105+ или Firefox 121+ — из-за CSS-селектора `:has()`. Проверка выполнена 25 декабря 2026 года.
 
 ## Лицензия
 
@@ -171,6 +171,6 @@ bez-plashki-max/
 
 <div align="center">
 
-<!-- pixel-kit:footer style="modern" theme="emerald-clean" status="БЕЗ ПЛАШКИ MAX // ЛОКАЛЬНО И ПРИВАТНО" sub="v1.2.0 · MIT · GitHub" nav="НАВЕРХ" out="assets/generated/footer.svg" -->
+<!-- pixel-kit:footer style="modern" theme="emerald-clean" status="БЕЗ ПЛАШКИ MAX // ЛОКАЛЬНО И ПРИВАТНО" sub="v1.2.1 · MIT · GitHub" nav="НАВЕРХ" out="assets/generated/footer.svg" -->
 
 </div>
